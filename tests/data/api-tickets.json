@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Laptop not charging",
+    "description": "Sample ticket: laptop not charging.",
+    "category": "Hardware",
+    "priority": "High",
+    "status": "Open",
+    "created": "2026-11-18"
+  },
+  {
+    "id": 2,
+    "title": "Cannot log in to VPN",
+    "description": "Sample ticket: cannot log in to vpn.",
+    "category": "Network",
+    "priority": "High",
+    "status": "In Progress",
+    "created": "2026-11-18"
+  },
+  {
+    "id": 5,
+    "title": "Request a second monitor",
+    "description": "Sample ticket: request a second monitor.",
+    "category": "Hardware",
+    "priority": "Low",
+    "status": "Closed",
+    "created": "2026-11-18"
+  },
+  {
+    "id": 3,
+    "title": "Need access to the shared project folder",
+    "description": "Sample ticket: need access to the shared project folder.",
+    "category": "Access",
+    "priority": "Medium",
+    "status": "Open",
+    "created": "2026-11-18"
+  },
+  {
+    "id": 4,
+    "title": "Excel keeps crashing on startup",
+    "description": "Sample ticket: excel keeps crashing on startup.",
+    "category": "Software",
+    "priority": "Medium",
+    "status": "Resolved",
+    "created": "2026-11-18"
+  }
+]

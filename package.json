@@ -1,0 +1,19 @@
+{
+  "name": "ticket-app-tests",
+  "version": "1.0.0",
+  "description": "Playwright UI and API tests for the ticket app",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:ui": "playwright test tests/ui --project=chromium",
+    "test:api": "playwright test tests/api --project=chromium",
+    "test:smoke": "playwright test --project=chromium --grep @smoke",
+    "test:repeat": "node scripts/run-five-times.cjs",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}

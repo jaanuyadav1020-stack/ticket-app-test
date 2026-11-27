@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Laptop not charging",
+    "category": "Hardware",
+    "priority": "High",
+    "status": "Open"
+  },
+  {
+    "id": 2,
+    "title": "Cannot log in to VPN",
+    "category": "Network",
+    "priority": "High",
+    "status": "In Progress"
+  },
+  {
+    "id": 5,
+    "title": "Request a second monitor",
+    "category": "Hardware",
+    "priority": "Low",
+    "status": "Closed"
+  },
+  {
+    "id": 3,
+    "title": "Need access to the shared project folder",
+    "category": "Access",
+    "priority": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 4,
+    "title": "Excel keeps crashing on startup",
+    "category": "Software",
+    "priority": "Medium",
+    "status": "Open"
+  }
+]
